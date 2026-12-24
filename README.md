@@ -6,3 +6,5 @@ Viseur en overlay pour Windows, en Rust.
 - Ctrl+F10 : arreter
 
 Compiler : `cargo build --release`
+
+entièrement fait par ia
