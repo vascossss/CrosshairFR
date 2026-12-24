@@ -1,0 +1,17 @@
+[package]
+name = "crosshairfr"
+version = "3.0.0"
+edition = "2021"
+
+[dependencies]
+eframe = "=0.29.1"
+serde_json = { version = "1", features = ["preserve_order"] }
+miniz_oxide = "0.8"
+base64 = "0.22"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
